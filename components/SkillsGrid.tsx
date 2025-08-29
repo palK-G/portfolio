@@ -1,18 +1,26 @@
 // components/SkillsGrid.tsx
 import React, { useMemo } from 'react';
 import { motion } from 'framer-motion';
-import { FaPython, FaDatabase, FaChartBar, FaCode, FaReact, FaJs, FaNodeJs, FaGithub } from 'react-icons/fa';
+import { FaPython, FaDatabase, FaChartBar, FaCode, FaReact, FaJs, FaNodeJs, FaGithub, FaAngular, FaJava, FaPhp, FaDocker, FaVuejs, FaLaravel, FaAws, FaGitlab } from 'react-icons/fa';
 
 const SkillsGrid = () => {
   const skills = useMemo(() => [
+    { icon: <FaJs />, name: 'JavaScript' },
+    { icon: <FaPhp />, name: 'PHP' },
+    { icon: <FaJava />, name: 'Java' },
     { icon: <FaPython />, name: 'Python' },
+    { icon: <FaNodeJs />, name: 'Node.js' },
+    { icon: <FaReact />, name: 'React' },
+    { icon: <FaAngular />, name: 'Angular' },
+    { icon: <FaVuejs />, name: 'Vue' },
+    { icon: <FaLaravel />, name: 'Laravel' },
+    { icon: <FaAws />, name: 'AWS' },
+    { icon: <FaDocker />, name: 'Docker' },
     { icon: <FaDatabase />, name: 'SQL' },
     { icon: <FaChartBar />, name: 'Power BI' },
     { icon: <FaCode />, name: 'Data Viz' },
-    { icon: <FaJs />, name: 'JavaScript' },
-    { icon: <FaReact />, name: 'React' },
-    { icon: <FaNodeJs />, name: 'Node.js' },
     { icon: <FaGithub />, name: 'Git' },
+    { icon: <FaGitlab />, name: 'Gitlab' },
   ], []);
 
   const skillVariants = {

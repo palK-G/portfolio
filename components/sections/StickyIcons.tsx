@@ -15,10 +15,8 @@ const StickyIcons: React.FC = () => {
   const isLargeScreen = useMediaQuery('(min-width: 768px)');
 
   const socialLinks: IconLinkProps[] = [
-    { icon: FaGithub, href: 'https://github.com/krishnavalliappan' },
-    { icon: FaLinkedin, href: 'https://www.linkedin.com/in/krishnavalliappan/' },
-    { icon: FaInstagram, href: 'https://www.instagram.com/_krishnav24/' },
-    { icon: FaTwitter, href: 'https://x.com/krish_kumar2498' },
+    { icon: FaGithub, href: 'https://github.com/palK-G' },
+    { icon: FaLinkedin, href: 'https://www.linkedin.com/in/zachary-tate-martin-611473378/' },
   ];
 
   useEffect(() => {
@@ -75,10 +73,10 @@ const StickyIcons: React.FC = () => {
           animate={contentControls}
         >
           <a
-            href="mailto:krishnavalliappan02@gmail.com"
+            href="mailto:martin.tate.zachary@gmail.com"
             className="text-foreground hover:text-primary transition-colors duration-200 pb-2"
           >
-            krishnavalliappan02@gmail.com
+            martin.tate.zachary@gmail.com
           </a>
         </motion.div>
         <motion.div 

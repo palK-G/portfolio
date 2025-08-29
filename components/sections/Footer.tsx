@@ -9,11 +9,8 @@ const Footer: React.FC = () => {
   const isMobile = useMediaQuery('(max-width: 768px)');
 
   const socialLinks = [
-    { icon: FaGithub, href: 'https://github.com/krishnavalliappan' },
-    { icon: FaLinkedin, href: 'https://www.linkedin.com/in/krishnavalliappan/' },
-    { icon: FaInstagram, href: 'https://www.instagram.com/_krishnav24/' },
-    { icon: FaTwitter, href: 'https://x.com/krish_kumar2498' },
-    { icon: FaEnvelope, href: 'mailto:krishnavalliappan02@gmail.com' },
+    { icon: FaGithub, href: 'https://github.com/palK-G' },
+    { icon: FaLinkedin, href: 'https://www.linkedin.com/in/zachary-tate-martin-611473378/' },
   ];
 
   return (
@@ -50,7 +47,7 @@ const Footer: React.FC = () => {
           <p className="text-lg font-mono">
             Designed & Built by{' '}
             <span className="text-primary font-bold">
-              Krishnakumar
+              Zachary Tate Martin
             </span>{' '}
             <span className="animate-pulse inline-block">🚀</span>
           </p>

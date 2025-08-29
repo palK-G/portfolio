@@ -1,8 +1,18 @@
 // data/workExperience.ts
-import { FaBriefcase, FaPython, FaDatabase, FaChartBar, FaAws, FaReact, FaChalkboardTeacher, } from 'react-icons/fa';
-import { SiPowerbi } from 'react-icons/si';
+import {
+  FaBriefcase,
+  FaPython,
+  FaDatabase,
+  FaChartBar,
+  FaAws,
+  FaReact,
+  FaChalkboardTeacher,
+  FaNodeJs,
+  FaJava,
+} from "react-icons/fa";
+import { SiPowerbi } from "react-icons/si";
 import { PiMathOperationsFill } from "react-icons/pi";
-import React from 'react';
+import React from "react";
 
 export interface Skill {
   name: string;
@@ -20,60 +30,63 @@ export interface WorkExperience {
 }
 
 export const workExperiences: WorkExperience[] = [
-{
-    company: "Concordia University",
-    position: "TA - Transform Calculus and PDE",
-    duration: "Sep 2023 - Dec 2023",
-    year: 2023,
+  {
+    company: "Function Health",
+    position: "Senior Software Engineer",
+    duration: "Jan 2022 - Aug 2025",
+    year: 2022,
     description: [
-      "Crafted Python simulations to visualize (Fourier Series, Laplace Transforms, PDEs) solutions, enhancing student understanding of the link between theory and real-world applications.",
-      "Facilitated collaborative learning by leading group discussions and encouraging peer support, building a positive and productive learning environment.",
-      "Received excellent student feedback, contributing to a 20% increase in satisfaction ratings compared to previous terms."
+      "Led development of a patient-facing health insights platform using React, Next.js, and TypeScript, enhancing engagement with secure and responsive dashboards.",
+      "Built and optimized backend services with Node.js and Java, reducing API latency by 35% and supporting large-scale diagnostic data pipelines.",
+      "Deployed AWS Lambda serverless functions to process lab results in real time while managing millions of health records with AWS RDS.",
+      "Implemented HIPAA-compliant data flows, role-based access, and automated testing frameworks that cut production bugs by 30%",
     ],
     skills: [
-      { name: "Python", icon: FaPython },
-      { name: "Teaching", icon: FaChalkboardTeacher },
-      { name: "Mathematics", icon: PiMathOperationsFill },
+      { name: "Node.js", icon: FaNodeJs },
+      { name: "React.js", icon: FaReact },
+      { name: "Mentoring", icon: FaChalkboardTeacher },
+      { name: "AWS", icon: FaAws },
     ],
-    logo: "/logos/concordia-university.png" // Add the path to the Concordia University logo
+    logo: "/logos/functionHealth-logo.png", // Add the path to the Concordia University logo
   },
   {
-    company: "IA Flow Elements",
-    position: "Associate Data Analyst",
-    duration: "April 2020 – July 2022",
-    year: 2020,
+    company: "Nuvalence",
+    position: "Full Stack Developer",
+    duration: "Dec 2018 – Dec 2021",
+    year: 2018,
     description: [
-      "Engineered a predictive model using machine learning algorithms to forecast sales trends, enhancing decision-making accuracy and contributing to a 15% uplift in sales projections accuracy.",
-      "Boosted data processing efficiency by 40% via custom Python scripts for ETL automation, ensuring precise data handling from extraction to in-depth analysis, integrating with AWS cloud.",
-      "Led the team to optimize data processing workflows by 30% by migrating to AWS, enhancing both data handling efficiency and system scalability while also ensuring data accuracy.",
-      "Developed a Python-based application with a Tkinter GUI for the marketing team to add and track quotes, integrating with Power BI to visually monitor progress and improve quote management efficiency.",
-      "Established efficiency metrics and automated Excel dashboards using VBA scripting, which boosted the productivity and efficiency of designers and CAD technicians by over 25%.",
-      "Enhanced business process efficiency and decision support by collaborating with teams to optimize data workflows and designing tailored Power BI dashboards and KPI reports, resulting in improved strategic planning across the organization."
+      "Developed and maintained large-scale E-commerce platforms using .NET, C#, SQL Server, and modern JavaScript frameworks, improving site performance and customer experience.",
+      "Built another E-commerce solution with PHP, Laravel, Angular, and React, leveraging Docker and Jenkins to streamline CI/CD and speed up deployments.",
+      "Contributed to an Ad Tech project using React, Node.js, and Python, delivering real-time campaign insights through microservices and RESTful APIs.",
+      "Optimized database performance with Microsoft T-SQL and MySQL query tuning, reducing response times for high-volume transactions by 25%.",
+      "Helped decouple monoliths into microservices and introduced automated testing practices across teams.",
     ],
     skills: [
+      { name: "Java", icon: FaJava },
       { name: "Python", icon: FaPython },
       { name: "SQL", icon: FaDatabase },
       { name: "Power BI", icon: SiPowerbi },
       { name: "AWS", icon: FaAws },
       { name: "Data Visualization", icon: FaChartBar },
     ],
-    logo: "/logos/ia-flow.png"
+    logo: "/logos/Nuvalence-logo.png",
   },
   {
-    company: "IA Flow Elements",
-    position: "CAD Designer",
-    duration: "June 2019 – March 2020",
-    year: 2019,
+    company: "Chewy",
+    position: "Software Engineer",
+    duration: "Nov 2012 – Nov 2018",
+    year: 2012,
     description: [
-      "Designed flow elements according to provided specifications using RW Miller software, improving product performance in the oil & gas sector.",
-      "Managed technical quotations, effectively converting quotes to orders, demonstrating strong business communication skills.",
-      "Handled client-centric reporting and documentation, ensuring tailored solutions and high customer satisfaction."
+      "Built and enhanced the Vet Care platform frontend with React, improving appointment scheduling, prescription management, and customer experience.",
+      "Developed backend services for the platform using Node.js, Sequelize, PostgreSQL, and AWS (Lambda, S3) to handle secure storage and retrieval of pet health records.",
+      "Optimized database queries and Sequelize ORM models to improve response times for high-volume prescription and appointment data.",
+      "Implemented serverless workflows with AWS Lambda to scale data processing, reducing infrastructure overhead and improving reliability.",
     ],
     skills: [
-      { name: "CAD", icon: FaReact },
+      { name: "React", icon: FaReact },
       { name: "Technical Documentation", icon: FaChartBar },
       { name: "Client Communication", icon: FaBriefcase },
     ],
-    logo: "/logos/ia-flow.png"
-  }
+    logo: "/logos/Chewy-logo.png",
+  },
 ];

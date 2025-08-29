@@ -17,14 +17,14 @@ const Terminal = () => {
 
   const codeLines: CodeLines = useMemo(() => ({
     python: [
-      'print("Hello, World! 👋 I\'m Krishnakumar")',
-      'print("Based in Canada 🍁 🇨🇦")',
-      'print("From Data to Code: Software Developer with 2+ years in Python, JavaScript, and Data Analytics, specializing in Web Development and Automation")'
+      'print("Hello, World! 👋 I\'m Zack")',
+      'print("Based in Texas 🇺🇸")',
+      'print("From Data to Code: Senior Full Stack Developer with 12+ years of experience in JavaScript, TypeScript, and Python, specializing in scalable web applications, cloud-native solutions, and automation across HealthTech, E-commerce, and Retail industries.")'
     ],
     javascript: [
-      'console.log("Hello, World! 👋 I\'m Krishnakumar");',
-      'console.log("Based in Canada 🍁 🇨🇦");',
-      'console.log("From Data to Code: Software Developer with 2+ years in Python, JavaScript, and Data Analytics, specializing in Web Development and Automation");'
+      'console.log("Hello, World! 👋 I\'m Zack");',
+      'console.log("Based in Texas 🇺🇸");',
+      'console.log("From Data to Code: Senior Full Stack Developer with 12+ years of experience in JavaScript, TypeScript, and Python, specializing in scalable web applications, cloud-native solutions, and automation across HealthTech, E-commerce, and Retail industries.");'
     ]
   }), []);
 
@@ -121,7 +121,7 @@ const Terminal = () => {
           transition={{ delay: 1, duration: 0.4 }}
         >
           <RiTerminalBoxFill className="text-primary mr-2" />
-          <span className="text-primary">krishna@portfolio:~$</span>
+          <span className="text-primary">zachary@portfolio:~$</span>
           <span className="text-secondary ml-2">&gt;&gt;</span>
           <span className='text-muted-foreground'>{activeTab}</span>
         </motion.div>

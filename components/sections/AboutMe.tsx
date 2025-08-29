@@ -26,22 +26,24 @@ const AboutMe: React.FC = () => {
           </CardHeader>
           <CardContent className="text-sm sm:text-base text-foreground space-y-4">
             <p>
-              👋 Hello there! I&apos;m Krishnakumar, a Data Analyst with a knack for decoding complicated data and spinning it into a meaningful narrative. My fascination for math was nurtured from childhood, all thanks to my math-genius mother.
+            👋 Hello there! I’m Zachary Tate Martin, a Senior Full Stack Developer who thrives on building scalable, user-focused applications. My love for technology started early, and over the past 12+ years, I’ve had the privilege of delivering impactful solutions across HealthTech, E-commerce, and Retail.
             </p>
             <p>
-              <FaCode className="inline-block mr-2" /> 
-              Post my two-year stint as a data analyst, I decided to plunge into the world of academia to pursue my master&apos;s. Here, I found myself teaching Transform Calculus, which was quite an eye-opener. I realized that programming and math weren&apos;t just two separate entities, they were two sides of the same coin. This understanding ignited my interest in data analysis and machine learning.
+            💻 My career journey has taken me through roles at Chewy, Nuvalence, and Function Health, where I worked on everything from patient health platforms to large-scale E-commerce systems. Along the way, I became fluent in JavaScript, TypeScript, and Python, and picked up a toolkit of frameworks like React, Angular, Vue.js, and Node.js — plus a knack for cloud-native development on AWS.
+            </p>
+            <p>
+            🔧 What excites me most is solving complex problems with clean, efficient code. Whether it’s optimizing a database query to shave milliseconds off a response time or designing serverless pipelines that process millions of records in real time, I enjoy crafting systems that just work.
             </p>
             <p>
               When I&apos;m not crunching numbers or coding, you might find me:
             </p>
             <ul className="list-disc pl-5 space-y-2">
-              <li><FaPizzaSlice className="inline-block mr-2" /> On a never-ending quest for the perfect pizza recipe</li>
-              <li><FaHiking className="inline-block mr-2" /> Exploring new hiking trails (and probably getting lost)</li>
-              <li><FaPuzzlePiece className="inline-block mr-2" /> Solving puzzles that make my brain do backflips</li>
+              <li>🍕 Trying out new pizza spots (still searching for the perfect slice)</li>
+              <li>🥾 Hitting a hiking trail somewhere off the beaten path</li>
+              <li>🧩 Tackling puzzles and brainteasers that keep me sharp</li>
             </ul>
             <p>
-              At present, I&apos;m eagerly diving into the deep end of machine learning and dabbling in web development as a bit of a side hobby. The intersection of data science and technology holds endless possibilities, and I can&apos;t wait to explore them all. I&apos;m a firm believer in lifelong learning and self-improvement, so I seize every opportunity to learn, regardless of the circumstances. And honestly, making life a tad simpler with these skills - now, isn&apos;t that a fun thought?
+            At present, I’m diving deeper into system design and cloud engineering, with an eye toward blending performance, scalability, and security. I believe in lifelong learning and continuous improvement — technology evolves, and I love evolving with it. After all, isn’t making life simpler with smart solutions what makes this journey so rewarding?
             </p>
           </CardContent>
         </Card>
