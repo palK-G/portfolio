@@ -10,7 +10,7 @@ import Footer from "@/components/sections/Footer";
 import { Analytics } from "@vercel/analytics/react"
 
 export const metadata = {
-  title: "<Zack />",
+  title: "Zack",
   description: "Personal portfolio of Zack",
 };
 
@@ -45,6 +45,12 @@ export default function RootLayout({
   return (
     <html lang="en">
       <head>
+        <link
+          rel="icon"
+          type="image/png"
+          sizes="32x32"
+          href="./code.png"
+        />
         <meta property="og:title" content="Zachary's Portfolio" />
         <meta
           property="og:description"
